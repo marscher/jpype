@@ -27,6 +27,7 @@ Parts of the documentation
    imports
    android
    android_build
+   support
    CHANGELOG
    develguide
 

@@ -36,6 +36,21 @@ access to the entirety of CPython and Java libraries.
 The work on this project began on `Sourceforge <http://sourceforge.net/projects/jpype/>`__.
 LLNL-CODE- 812311
 
+Commercial support
+------------------
+
+Independent commercial support for JPype is offered by maintainer
+Martin K. Scherer, personally: migrations from JayDeBeApi to
+``jpype.dbapi2``, testing of your JPype usage against new Python and
+JDK releases, and priority handling of your issues.  Contact:
+see `Martin's GitHub profile <https://github.com/marscher>`__.
+
+This offer is separate from the JPype project and is not endorsed by
+Lawrence Livermore National Laboratory or any other maintainer's
+employer, and it does not commit the time of other maintainers.
+Changes to JPype itself are free, go through the normal review process
+like every other contribution, and are not for sale.
+
 
 .. |alerts| image:: https://img.shields.io/lgtm/alerts/g/jpype-project/jpype.svg?logo=lgtm&logoWidth=18
 .. _alerts: https://lgtm.com/projects/g/jpype-project/jpype/alerts/
